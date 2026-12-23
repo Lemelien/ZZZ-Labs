@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "ZZZ",
+    "Projects": [
+      {
+        "Path": "WinFormsView\\WinFormsView.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
